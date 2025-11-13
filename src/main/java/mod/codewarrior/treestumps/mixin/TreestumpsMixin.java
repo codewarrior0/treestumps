@@ -35,7 +35,7 @@ public abstract class TreestumpsMixin {
     public boolean isLog(BlockState state) {
         if (state.getBlock() instanceof PillarBlock) {
             if (state.getProperties().contains(PillarBlock.AXIS)) {
-                return state.get(PillarBlock.AXIS).equals(Direction.Axis.Y);
+                return state.get(PillarBlock.AXIS).equals(Direction.Axis.Y) && state.isIn(BlockTags.LOGS);
             }
         }
 
